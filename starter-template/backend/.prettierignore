@@ -1,0 +1,41 @@
+# 依赖
+node_modules
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# 构建输出
+dist
+build
+.next
+out
+
+# 缓存
+.turbo
+.cache
+.parcel-cache
+
+# 测试覆盖率
+coverage
+.nyc_output
+
+# 日志
+*.log
+logs
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# 其他
+*.min.js
+*.min.css
+*.bundle.js
